@@ -7,6 +7,7 @@ Automatically stops all Dev EC2 instances every day at 8:00 PM IST to save cost.
 
 ## Architecture
 EventBridge Scheduler -> Lambda -> EC2 Stop API
+![Architecture](architecture.jpg)
 
 - **EventBridge Scheduler:** `stop-dev-daily` - Triggers daily at 8:00 PM
 - **Lambda:** `cost-optimizer-stop-ec2` - Stops the EC2 instances
